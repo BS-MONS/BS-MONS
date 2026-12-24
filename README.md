@@ -6,6 +6,10 @@
 </a>
 
 <p>
+  Full-Stack Software Developer building multi-tenant platforms, enterprise management systems, and cross-platform web & mobile apps with <strong>FastAPI</strong>, <strong>React</strong>, <strong>Flutter</strong>, and <strong>Docker</strong>.
+</p>
+
+<p>
   <a href="https://www.linkedin.com/in/haythame-amattouch/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -45,12 +49,10 @@
 
 ---
 
-### 🏆 GitHub Trophies:
+### 📈 Contribution Activity:
 
-<p align="left">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=BS-MONS&theme=radical&no-bg=true&row=1&column=7" alt="GitHub Trophies" />
-  </a>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=BS-MONS&theme=react-dark&bg_color=0d1117&color=f75c7e&line=f75c7e&point=38bdf8&area=true&hide_border=false" alt="BS-MONS Activity Graph" width="100%" />
 </p>
 
 ---
