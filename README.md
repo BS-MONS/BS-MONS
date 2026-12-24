@@ -56,7 +56,7 @@
 ### 📈 Contribution Activity:
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=BS-MONS&theme=react-dark&bg_color=0d1117&color=f75c7e&line=f75c7e&point=38bdf8&area=true&hide_border=false" alt="BS-MONS Activity Graph" width="100%" />
+  <img src="https://ghchart.rshah.org/f75c7e/BS-MONS" alt="BS-MONS Contribution Activity" width="100%" />
 </p>
 
 ---
