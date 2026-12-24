@@ -66,5 +66,6 @@
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | **[emds-world-gmao](https://github.com/BS-MONS/emds-world-gmao)** | Full-stack CMMS/GMAO platform with a Multi-Tenant GMAO Factory & Creator Dashboard to provision isolated per-company databases and standalone Docker instances. | `FastAPI` `React` `Flutter` `Docker` |
+| **[community-awards-voting](https://github.com/BS-MONS/community-awards-voting)** | Discord OAuth2-authenticated community awards & category voting platform with locked ballots, live tallies, and PostgreSQL/local persistence. | `Node.js` `PostgreSQL` `HTML/CSS/JS` |
 | **[hotel-management-system](https://github.com/BS-MONS/hotel-management-system)** | Complete hotel management system built in C++. | `C++` |
 | **[-Restaurant-management-system-](https://github.com/BS-MONS/-Restaurant-management-system-)** | Web-based restaurant management system. | `PHP` |
