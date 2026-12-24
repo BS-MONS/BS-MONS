@@ -11,10 +11,12 @@
 
 <p>
   <a href="https://www.linkedin.com/in/haythame-amattouch/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&labelColor=161b22" alt="LinkedIn" />
   </a>
-  <img src="https://img.shields.io/badge/Passion-BMW-0066B1?style=for-the-badge&logo=bmw&logoColor=white" alt="BMW" />
-  <img src="https://img.shields.io/badge/Hobby-Gaming-F75C7E?style=for-the-badge&logo=steam&logoColor=white" alt="Gaming" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Driven_By-BMW-0066B1?style=for-the-badge&logo=bmw&logoColor=38bdf8&labelColor=161b22" alt="BMW" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Player-Gaming-F75C7E?style=for-the-badge&logo=steam&logoColor=F75C7E&labelColor=161b22" alt="Gaming" />
 </p>
 
 </div>
