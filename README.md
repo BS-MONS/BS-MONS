@@ -5,10 +5,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=F75C7E&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Haythame+Amattouch+%F0%9F%91%8B;Full-Stack+Developer+%7C+FastAPI+%E2%80%A2+React+%E2%80%A2+Flutter;Building+EMDS+World+GMAO+%26+Multi-Tenant+Systems" alt="Typing SVG" />
 </a>
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=BS-MONS&label=Profile%20Views&color=f75c7e&style=flat-square" alt="Profile Views" />
-</p>
-
 </div>
 
 ---
