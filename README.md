@@ -27,7 +27,7 @@
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,fastapi,react,flutter,php,cpp,bash,html,css,js,ts,nodejs,postgres,mysql,docker,git,github,vscode,linux&perline=12" alt="Technical Skills" />
+    <img src="https://skillicons.dev/icons?i=py,django,fastapi,react,flutter,php,cpp,bash,html,css,js,ts,nodejs,postgres,mysql,sqlite,docker,git,github,vscode,linux&perline=12" alt="Technical Skills" />
   </a>
 </p>
 
@@ -46,7 +46,7 @@
   </tr>
   <tr>
     <td colspan="2" align="center">
-      <img src="https://streak-stats.demolab.com?user=BS-MONS&theme=radical&background=0d1117&border=30363d" alt="GitHub Streak" height="175" />
+      <img src="https://streak-stats.demolab.com?user=BS-MONS&theme=radical&background=0d1117&border_color=30363d" alt="GitHub Streak" height="175" />
     </td>
   </tr>
 </table>
@@ -65,6 +65,7 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
+| **AttendX** *(Private)* | Full-stack university attendance management system featuring per-session QR code check-in with instant session closing, absence justification workflows, and PDF/Excel absence report exports. | `Django` `Python` `SQLite/PostgreSQL` `Bootstrap` |
 | **[emds-world-gmao](https://github.com/BS-MONS/emds-world-gmao)** | Full-stack CMMS/GMAO platform with a Multi-Tenant GMAO Factory & Creator Dashboard to provision isolated per-company databases and standalone Docker instances. | `FastAPI` `React` `Flutter` `Docker` |
 | **[community-awards-voting](https://github.com/BS-MONS/community-awards-voting)** | Discord OAuth2-authenticated community awards & category voting platform with locked ballots, live tallies, and PostgreSQL/local persistence. | `Node.js` `PostgreSQL` `HTML/CSS/JS` |
 | **[hotel-management-system](https://github.com/BS-MONS/hotel-management-system)** | Complete hotel management system built in C++. | `C++` |
