@@ -5,6 +5,12 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=F75C7E&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Haythame+Amattouch+%F0%9F%91%8B;Full-Stack+Developer+%7C+FastAPI+%E2%80%A2+React+%E2%80%A2+Flutter;Building+EMDS+World+GMAO+%26+Multi-Tenant+Systems" alt="Typing SVG" />
 </a>
 
+<p>
+  <a href="https://www.linkedin.com/in/haythame-amattouch/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
+
 </div>
 
 ---
