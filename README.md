@@ -2,17 +2,19 @@
 
 <!-- Animated Greeting -->
 <a href="https://github.com/BS-MONS">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=F75C7E&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Haythame+Amattouch+%F0%9F%91%8B;Computer+Engineering+Student+%40+EMSI+(4IIR);Full-Stack+Developer+%7C+Web%2C+Mobile+%26+Backend" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=F75C7E&center=true&vCenter=true&width=680&lines=Hi+there%2C+I'm+Haythame+Amattouch+%F0%9F%91%8B;Engineering+Student+%40+EMSI+(4IIR+-+2%C3%A8me+ann%C3%A9e);Full-Stack+Developer+%7C+Web%2C+Mobile+%26+Backend;Gamer+%F0%9F%8E%AE+%26+BMW+Enthusiast+%F0%9F%8F%8E%EF%B8%8F" alt="Typing SVG" />
 </a>
 
 <p>
-  Computer Science &amp; Network Engineering Student at <strong>EMSI (4IIR — 2ème année cycle d'ingénieur)</strong> &bull; Full-Stack Developer building web, mobile, and backend applications.
+  Computer Science &amp; Network Engineering Student at <strong>EMSI (4IIR — 2ème année cycle d'ingénieur)</strong> &bull; Full-Stack Developer building web, mobile, and backend apps. Off the keyboard: into <strong>Gaming</strong> 🎮 and <strong>BMW</strong> cars 🏎️.
 </p>
 
 <p>
   <a href="https://www.linkedin.com/in/haythame-amattouch/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
+  <img src="https://img.shields.io/badge/Passion-BMW-0066B1?style=for-the-badge&logo=bmw&logoColor=white" alt="BMW" />
+  <img src="https://img.shields.io/badge/Hobby-Gaming-F75C7E?style=for-the-badge&logo=steam&logoColor=white" alt="Gaming" />
 </p>
 
 </div>
